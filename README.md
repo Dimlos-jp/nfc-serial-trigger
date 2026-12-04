@@ -41,7 +41,7 @@ notification and a **UI Interaction** action that clicks **Open**.
 
 ## Notes
 
-- If another installed app also handles this type of tag, Android may ask which app to use.
+- If another installed app also handles this type of tag (e.g. NFC Tools), Android asks which app to use every time.There is no "Always" option for NFC, so disable or uninstall the other app if you want the trigger to fire directly.
 - The serial is the tag's UID. It identifies the card, but it is not a security feature:
   UIDs can be copied to special cards.
 - Requires Android 8.0 or later with NFC.
