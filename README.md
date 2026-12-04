@@ -9,6 +9,11 @@ Works as a trigger in **MacroDroid** (Triggers > Tasker/Locale Plugin) and in **
 amiibo cards are locked and cannot be written, so they cannot be used with MacroDroid's own
 NFC Tag trigger. This plugin only reads the card's serial, so the card is never modified.
 
+## Background
+
+I used to do this with Locale NFC Plugin, but it is no longer distributed and did not work on
+recent Android versions, so I made this plugin as a replacement.
+
 ## Download
 
 Download the APK from [Releases](../../releases). It is a debug build, so Android may warn
@@ -36,7 +41,7 @@ notification and a **UI Interaction** action that clicks **Open**.
 
 ## Notes
 
-- If another installed app also handles this type of tag (e.g. NFC Tools), Android asks which app to use every time.There is no "Always" option for NFC, so disable or uninstall the other app if you want the trigger to fire directly.
+- If another installed app also handles this type of tag, Android may ask which app to use.
 - The serial is the tag's UID. It identifies the card, but it is not a security feature:
   UIDs can be copied to special cards.
 - Requires Android 8.0 or later with NFC.
